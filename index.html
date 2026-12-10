@@ -80,7 +80,7 @@
             Специалист по информационной безопасности
           </p>
           <p class="hero-lead">
-            Специализируюсь на информационной безопасности: пишу на <strong>C/C++</strong>, работаю в <strong>Linux</strong>, разбираюсь в компьютерных сетях и <strong>веб-безопасности</strong>. Разрабатываю практические инструменты для OSINT, научного моделирования и низкоуровневой обработки данных.
+            Специализируюсь на информационной безопасности и системной разработке на <strong>C/C++</strong>: работаю в <strong>Linux</strong>, разбираюсь в компьютерных сетях и <strong>веб-безопасности</strong>. Разрабатываю кроссплатформенные и нативные приложения — от утилит безопасного удаления данных и OSINT-инструментов до научного моделирования.
           </p>
 
           <div class="hero-actions">
@@ -165,7 +165,7 @@
               Специалист по информационной безопасности с хорошей технической базой, объединяющей системное программирование, компьютерные сети и веб-разработку. Уверенно работаю в окружении ОС Linux: терминал, написание Bash-скриптов для автоматизации, управление правами доступа и работа с системными службами.
             </p>
             <p>
-              Хорошо ориентируюсь в компьютерных сетях (модель OSI, стек TCP/IP, DNS, HTTP/HTTPS, разбор сетевого трафика). Практика на C и C++ даёт понимание низкоуровневых механизмов работы систем, управления памятью и основных рисков безопасности.
+              Хорошо ориентируюсь в компьютерных сетях (модель OSI, стек TCP/IP, DNS, HTTP/HTTPS, разбор сетевого трафика). Практика на C и современном C++20 (RAII, многопоточность, системные вызовы POSIX и Win32, отделение ядра в библиотеки, GUI на Dear ImGui и Qt) даёт понимание низкоуровневых механизмов работы ОС, безопасного управления памятью и файловыми системами.
             </p>
             <p>
               Знание Front-End помогает оценивать безопасность веб-ресурсов со стороны клиента — выявлять риски XSS, CSRF и небезопасных конфигураций CORS. Базовые навыки Python применяю для автоматизации рутинных задач и парсинга логов.
@@ -211,13 +211,53 @@
           <span class="section-index">02 // PROJECTS</span>
           <h2 class="section-title">Последние проекты на GitHub</h2>
           <p class="section-desc">
-            Практические проекты из последних 3 репозиториев — от нативного OSINT-приложения на C++20 до научного моделирования на Qt и автоэнкодера сжатия изображений на чистом C.
+            Практические проекты из последних 3 репозиториев — кроссплатформенная утилита безопасного удаления данных на C++20, нативное OSINT-приложение и научное моделирование на Qt.
           </p>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: OSINT-Search -->
+          <!-- Project 1: Secure-Wipe-Tool -->
           <article class="card project-card featured reveal">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="lang-badge">
+                  <span class="lang-dot cpp" aria-hidden="true"></span>C++20
+                </span>
+                <span class="project-date">Дек 2026</span>
+              </div>
+              <a href="https://github.com/Timka111/Secure-Wipe-Tool" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Открыть Secure-Wipe-Tool на GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://github.com/Timka111/Secure-Wipe-Tool" target="_blank" rel="noopener noreferrer">Secure-Wipe-Tool</a>
+            </h3>
+            <p class="project-summary">
+              Кроссплатформенное настольное приложение на C++20 (Dear ImGui + GLFW + OpenGL 3) для безопасной перезаписи и безвозвратного удаления файлов и каталогов под Linux и Windows.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Отдельное ядро <code>swcore</code> и асинхронный движок на <code>std::jthread</code> / <code>std::stop_token</code>, профили перезаписи (вкл. <strong>DoD 5220.22-M</strong>) и верификация по <code>SHA-256</code></li>
+              <li>Системный CSPRNG (<code>getrandom</code> / <code>BCryptGenRandom</code>) и RAII-буферы с гарантированной очисткой памяти (<code>explicit_bzero</code> / <code>SecureZeroMemory</code>)</li>
+              <li>Защита от атак по симлинкам (<code>O_NOFOLLOW</code>, <code>lstat/fstat</code>) на Linux и затирание <strong>NTFS ADS</strong> на Windows + <code>PathGuard</code> и <code>Dry-Run</code></li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tag">C++20</span>
+              <span class="tag">CMake</span>
+              <span class="tag">Dear ImGui</span>
+              <span class="tag">OpenGL 3</span>
+              <span class="tag">POSIX / Win32</span>
+            </div>
+          </article>
+
+          <!-- Project 2: OSINT-Search -->
+          <article class="card project-card reveal">
             <div class="project-top">
               <div class="project-meta">
                 <span class="lang-badge">
@@ -256,7 +296,7 @@
             </div>
           </article>
 
-          <!-- Project 2: HeterojunctionLab -->
+          <!-- Project 3: HeterojunctionLab -->
           <article class="card project-card reveal">
             <div class="project-top">
               <div class="project-meta">
@@ -292,45 +332,6 @@
               <span class="tag">Qt</span>
               <span class="tag">CMake</span>
               <span class="tag">Physics Modeling</span>
-            </div>
-          </article>
-
-          <!-- Project 3: scaling-bottleneck-cpp -->
-          <article class="card project-card reveal">
-            <div class="project-top">
-              <div class="project-meta">
-                <span class="lang-badge">
-                  <span class="lang-dot c" aria-hidden="true"></span>Pure C
-                </span>
-                <span class="project-date">Май 2026</span>
-              </div>
-              <a href="https://github.com/Timka111/scaling-bottleneck-cpp" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Открыть scaling-bottleneck-cpp на GitHub">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </a>
-            </div>
-
-            <h3 class="project-title">
-              <a href="https://github.com/Timka111/scaling-bottleneck-cpp" target="_blank" rel="noopener noreferrer">scaling-bottleneck-cpp</a>
-            </h3>
-            <p class="project-summary">
-              Низкоуровневая реализация нейросетевого автоэнкодера для сжатия изображений на чистом C без сторонних ML-библиотек, использующая масштабирование узкого горлышка (Bottleneck Scaling).
-            </p>
-
-            <ul class="project-highlights">
-              <li>Полный цикл forward/backprop (BCE loss + Fake-Quantization / Straight-Through Estimator) написан с нуля</li>
-              <li>Нарезка BMP-изображений на патчи 32×32 и сжатие в 32 целых числа с кастомным BMP I/O</li>
-              <li>Сжатие в <strong>~7.9×</strong> с настраиваемым параметром квантования <code>lambda</code> и PSNR до <strong>~28 дБ</strong></li>
-            </ul>
-
-            <div class="tag-row">
-              <span class="tag">Pure C</span>
-              <span class="tag">Autoencoder</span>
-              <span class="tag">STE Quantization</span>
-              <span class="tag">Makefile</span>
             </div>
           </article>
         </div>
@@ -402,10 +403,10 @@
               <h3>Программирование на C / C++</h3>
             </div>
             <p>
-              Хорошая практика на C и C++20 (ООП, структуры данных, указатели, управление памятью, STL, Qt, Dear ImGui). Понимание аспектов безопасности памяти, отладка в GDB, поиск утечек (Valgrind) и защита от переполнения буфера.
+              Практический опыт на C и современном C++20: ООП, RAII, STL, указатели, управление памятью, многопоточность (<code>std::jthread</code>, <code>std::stop_token</code>), сборка библиотек на CMake, GUI (Dear ImGui, OpenGL 3, DirectX 11, Qt). Работа с системными API POSIX / Win32 (ФС, CSPRNG, <code>explicit_bzero</code> / <code>SecureZeroMemory</code>), отладка в GDB и Valgrind.
             </p>
             <div class="progress-track">
-              <div class="progress-fill" data-width="80%"></div>
+              <div class="progress-fill" data-width="82%"></div>
             </div>
           </article>
 
@@ -475,8 +476,9 @@
             <span class="tool-chip">Iptables / UFW</span>
             <span class="tool-chip">Git / GitHub</span>
             <span class="tool-chip">CMake / Make</span>
+            <span class="tool-chip">POSIX / Win32 API</span>
             <span class="tool-chip">Qt</span>
-            <span class="tool-chip">Dear ImGui</span>
+            <span class="tool-chip">Dear ImGui / OpenGL</span>
             <span class="tool-chip">VS Code</span>
           </div>
         </div>

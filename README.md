@@ -23,7 +23,7 @@
 
 - **ОС Linux и CLI:** уверенная работа в терминале (`Bash/Zsh`), написание скриптов автоматизации, управление правами доступа (`chmod`, `chown`, `ACL`), работа со службами `systemd` и настройка безопасности ОС.
 - **Сети и анализ трафика:** модели OSI и TCP/IP, DNS, HTTP/HTTPS, TLS/SSL; захват и разбор пакетов (`Wireshark`, `tcpdump`), настройка файрволов (`iptables`, `ufw`) и аудит портов (`Nmap`).
-- **Системное программирование (C / C++):** понимание низкоуровневых механизмов работы систем и управления памятью, отладка (`GDB`, `Valgrind`), контроль утечек и защита от переполнения буфера; разработка десктопных и научных приложений (`C++20`, `Dear ImGui`, `Qt`).
+- **Системное программирование (C / C++):** опыт разработки на `C` и современном `C++20` — RAII, многопоточность (`std::jthread`, `std::stop_token`), отделение логики в библиотеки (`CMake`), системные API **POSIX / Win32** (работа с ФС, CSPRNG, защита от симлинк-атак, очистка буферов памяти `explicit_bzero` / `SecureZeroMemory`), отладка (`GDB`, `Valgrind`) и GUI (`Dear ImGui`, `Qt`).
 - **Веб-безопасность и Front-End:** знание `HTML5`, `CSS3`, `DOM` и `JavaScript` помогает оценивать безопасность веб-приложений со стороны клиента по стандартам **OWASP** (`XSS`, `CSRF`, `Clickjacking`) и настраивать защитные HTTP-заголовки (`CSP`, `CORS`, `HSTS`).
 - **Автоматизация на Python:** базовый синтаксис — скрипты для парсинга логов, HTTP-запросов и проверки конфигураций.
 
@@ -33,6 +33,21 @@
 
 <table>
   <tr>
+    <td width="33%" valign="top">
+      <h3>🧹 <a href="https://github.com/Timka111/Secure-Wipe-Tool">Secure-Wipe-Tool</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
+        <img src="https://img.shields.io/badge/Dear_ImGui-0f172a?style=flat-square" alt="Dear ImGui" />
+        <img src="https://img.shields.io/badge/OpenGL_3-5586A4?style=flat-square" alt="OpenGL 3" />
+        <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+      </p>
+      <p>Кроссплатформенное настольное приложение на C++20 для безопасной перезаписи и безвозвратного удаления файлов и каталогов под <b>Linux</b> и <b>Windows</b>.</p>
+      <ul>
+        <li>Отдельное ядро <code>swcore</code> + асинхронный движок на <code>std::jthread</code> / <code>std::stop_token</code>, профили перезаписи (вкл. <b>DoD 5220.22-M</b>) и верификация <code>SHA-256</code></li>
+        <li>Системный CSPRNG (<code>getrandom</code> / <code>BCryptGenRandom</code>) и RAII-буферы с гарантированным занулением памяти (<code>explicit_bzero</code> / <code>SecureZeroMemory</code>)</li>
+        <li>Защита от атак по симлинкам (<code>O_NOFOLLOW</code>, <code>lstat/fstat</code>) на Linux и очистка <b>NTFS ADS</b> на Windows + <code>PathGuard</code> и режим <code>Dry-Run</code></li>
+      </ul>
+    </td>
     <td width="33%" valign="top">
       <h3>🔍 <a href="https://github.com/Timka111/OSINT-Search">OSINT-Search</a></h3>
       <p>
@@ -63,20 +78,6 @@
         <li>Отслеживание координат (x, E) в реальном времени и экспорт в PNG/JPG/BMP</li>
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h3>🧠 <a href="https://github.com/Timka111/scaling-bottleneck-cpp">scaling-bottleneck-cpp</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Pure_C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-        <img src="https://img.shields.io/badge/ML_from_Scratch-0f172a?style=flat-square" alt="ML" />
-        <img src="https://img.shields.io/badge/Makefile-427819?style=flat-square&logo=gnu&logoColor=white" alt="Makefile" />
-      </p>
-      <p>Низкоуровневая реализация автоэнкодера для сжатия изображений на чистом C без сторонних ML-фреймворков с квантованием узкого горлышка (Bottleneck Scaling).</p>
-      <ul>
-        <li>Прямое и обратное распространение (BCE loss + Fake-Quantization / STE) с нуля</li>
-        <li>Кодирование патчей BMP 32×32 в 32 целых числа</li>
-        <li>Сжатие изображений в <b>~7.9×</b> с настраиваемой <code>lambda</code> и PSNR до <b>~28 дБ</b></li>
-      </ul>
-    </td>
   </tr>
 </table>
 
@@ -102,7 +103,7 @@
 | :--- | :--- |
 | **🐧 Linux и работа с терминалом** | Понимание CLI, `Bash/Zsh`, архитектуры POSIX, управление правами (`chmod`, `chown`, `ACL`), мониторинг процессов, службы `systemd`, настройка безопасности ОС (`Debian`, `Kali Linux`). |
 | **🌐 Компьютерные сети и протоколы** | Модели OSI и TCP/IP, адресация и маршрутизация, DNS, HTTP/HTTPS, TLS/SSL; захват и разбор трафика (`Wireshark`, `tcpdump`), диагностика узлов, настройка файрволов (`iptables`, `ufw`). |
-| **💻 Программирование на C / C++** | Хорошая практика на `C` и `C++20` (ООП, структуры данных, указатели, управление памятью, STL, `CMake`, `Qt`, `Dear ImGui`); отладка (`GDB`, `Valgrind`), поиск утечек и защита от переполнения буфера. |
+| **💻 Программирование на C / C++** | Практический опыт на `C` и `C++20` (ООП, RAII, STL, указатели, управление памятью, многопоточность `std::jthread`/`std::stop_token`, `CMake`, `Qt`, `Dear ImGui`, `OpenGL 3` / `DirectX 11`). Работа с системными API **POSIX / Win32** (ФС, CSPRNG, `explicit_bzero`/`SecureZeroMemory`), отладка в `GDB` и `Valgrind`, защита от утечек и переполнения буфера. |
 | **🛡️ Front-End и веб-безопасность** | Знание `HTML5`, `CSS3`, DOM и `JavaScript`; понимание основных клиентских угроз OWASP (`XSS`, `CSRF`, `Clickjacking`), настройка защитных HTTP-заголовков (`CSP`, `CORS`, `HSTS`) и безопасная вёрстка. |
 | **🐍 Python (Скрипты и автоматизация)** | Базовый синтаксис, скрипты для автоматизации рутинных задач, парсинг текстовых файлов и логов, отправка HTTP-запросов, утилиты проверки конфигураций. |
 | **🔧 Инструментарий аудита и разработки** | Работа с `Git / GitHub`, аудит портов и сервисов (`Nmap`), сборка проектов (`CMake`, `Make`, `MinGW`), изучение стандартов ИБ и принципов защищённой разработки. |
