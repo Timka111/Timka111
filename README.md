@@ -1,16 +1,164 @@
-### Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e293b,100:0284c7&height=190&section=header&text=%D0%A1%D0%B0%D0%B7%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%20%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D0%B9&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20Linux%20%E2%80%A2%20Web%20Security&descAlignY=62&descSize=16" width="100%" alt="Сазанович Тимофей — Специалист по информационной безопасности" />
 
-<!--
-**Timka111/Timka111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <br />
 
-Here are some ideas to get you started:
+  <a href="https://timka111.github.io/Timka111/">
+    <img src="https://img.shields.io/badge/Интерактивный_сайт--резюме-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Сайт-резюме" />
+  </a>
+  <a href="mailto:20080320tim@gmail.com">
+    <img src="https://img.shields.io/badge/20080320tim@gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+  <a href="https://t.me/+375333630802">
+    <img src="https://img.shields.io/badge/+375--33--363--08--02-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" />
+  </a>
+  <img src="https://img.shields.io/badge/Минск,_Беларусь-1e293b?style=for-the-badge&logo=openstreetmap&logoColor=38bdf8" alt="Минск, Беларусь" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👤 О себе и профессиональный профиль
+
+Специалист по **информационной безопасности** с глубокой технической подготовкой, объединяющей системное программирование на **C/C++**, архитектуру компьютерных сетей, администрирование **ОС Linux** и разработку современных веб-приложений.
+
+- **ОС Linux и CLI:** продвинутая работа в терминале (`Bash/Zsh`), написание скриптов автоматизации, управление правами доступа (`chmod`, `chown`, `ACL`), аудит сервисов `systemd` и харденинг ОС.
+- **Сети и анализ трафика:** модель OSI, стек TCP/IP, DNS, HTTP/HTTPS, TLS/SSL, захват и разбор пакетов (`Wireshark`, `tcpdump`), настройка межсетевых экранов (`iptables`, `ufw`) и аудит сервисов (`Nmap`).
+- **Системное программирование (C / C++):** понимание низкоуровневых механизмов работы систем и памяти, отладка (`GDB`, `Valgrind`), контроль утечек памяти и защита от переполнения буфера; разработка нативных десктопных и научных приложений (`C++20`, `Dear ImGui`, `Qt`).
+- **Веб-безопасность и Front-End:** уверенное владение `HTML5`, `CSS3`, `DOM` и `JavaScript` позволяет оценивать защищённость клиентской стороны по стандартам **OWASP** (`XSS`, `CSRF`, `Clickjacking`) и корректно настраивать HTTP-заголовки (`CSP`, `CORS`, `HSTS`).
+- **Автоматизация на Python:** скрипты для парсинга логов, отправки HTTP-запросов и проверки конфигураций.
+
+---
+
+## 🚀 Избранные проекты (последние 3 репозитория)
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🔍 <a href="https://github.com/Timka111/OSINT-Search">OSINT-Search</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
+        <img src="https://img.shields.io/badge/Dear_ImGui-0f172a?style=flat-square" alt="Dear ImGui" />
+        <img src="https://img.shields.io/badge/DirectX_11-107C10?style=flat-square" alt="DirectX 11" />
+        <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+      </p>
+      <p>Нативное десктопное приложение для комплексного OSINT-сбора и корреляции данных из открытых источников (телефон, никнейм, email, домен/IP, Telegram, изображения).</p>
+      <ul>
+        <li>Движок <b>Cross-Source Correlation & Entity Resolution</b> (взаимное подтверждение ссылок, Keybase / Gravatar MD5)</li>
+        <li>Многопоточный поиск никнеймов по <b>90+ площадкам и API</b></li>
+        <li>Разбор номеров по <b>187 кодам ITU</b> и базам СНГ/РФ/РБ + проверка утечек (LeakCheck, HudsonRock)</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚛️ <a href="https://github.com/Timka111/HeterojunctionLab">HeterojunctionLab</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt" />
+        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+        <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+      </p>
+      <p>Кроссплатформенное приложение для численного расчёта параметров и визуализации энергетических зонных диаграмм полупроводниковых гетероструктур.</p>
+      <ul>
+        <li>Расчёт контактного потенциала φ₀, ширины ОПЗ и баланса потенциалов</li>
+        <li>Интерактивные равновесные и изолированные зонные диаграммы с параболическим изгибом зон</li>
+        <li>Отслеживание координат (x, E) в реальном времени и экспорт в PNG/JPG/BMP</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧠 <a href="https://github.com/Timka111/scaling-bottleneck-cpp">scaling-bottleneck-cpp</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Pure_C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+        <img src="https://img.shields.io/badge/ML_from_Scratch-0f172a?style=flat-square" alt="ML" />
+        <img src="https://img.shields.io/badge/Makefile-427819?style=flat-square&logo=gnu&logoColor=white" alt="Makefile" />
+      </p>
+      <p>Низкоуровневая реализация автоэнкодера для сжатия изображений на чистом C без сторонних ML-фреймворков с квантованием узкого горлышка (Bottleneck Scaling).</p>
+      <ul>
+        <li>Прямое и обратное распространение (BCE loss + Fake-Quantization / STE) с нуля</li>
+        <li>Кодирование патчей BMP 32×32 в 32 целых числа</li>
+        <li>Сжатие изображений в <b>~7.9×</b> с настраиваемой <code>lambda</code> и PSNR до <b>~28 дБ</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛡️ Ключевые компетенции в ИБ
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Безопасность_приложений-0f172a?style=for-the-badge&logo=shield&logoColor=38bdf8" alt="AppSec" />
+  <img src="https://img.shields.io/badge/Харденинг_Linux-0f172a?style=for-the-badge&logo=linux&logoColor=38bdf8" alt="Linux Hardening" />
+  <img src="https://img.shields.io/badge/Анализ_сетевого_трафика-0f172a?style=for-the-badge&logo=wireshark&logoColor=38bdf8" alt="Network Analysis" />
+  <img src="https://img.shields.io/badge/Веб--безопасность_(XSS_/_CSRF_/_CSP)-0f172a?style=for-the-badge&logo=owasp&logoColor=38bdf8" alt="Web Security" />
+  <img src="https://img.shields.io/badge/Безопасная_работа_с_памятью_(C%2B%2B)-0f172a?style=for-the-badge&logo=cplusplus&logoColor=38bdf8" alt="Memory Safety" />
+  <img src="https://img.shields.io/badge/OSINT_&_Анализ_данных-0f172a?style=for-the-badge&logo=searxng&logoColor=38bdf8" alt="OSINT" />
+  <img src="https://img.shields.io/badge/Автоматизация_в_Bash_&_CLI-0f172a?style=for-the-badge&logo=gnubash&logoColor=38bdf8" alt="Bash" />
+</div>
+
+---
+
+## ⚙️ Профессиональные и технические навыки
+
+| Направление | Ключевые технологии и практический опыт |
+| :--- | :--- |
+| **🐧 Linux и работа с терминалом** | CLI, `Bash/Zsh`, POSIX-архитектура, управление правами (`chmod`, `chown`, `ACL`), мониторинг процессов, демоны `systemd`, харденинг ОС (`Debian`, `Kali Linux`). |
+| **🌐 Компьютерные сети и протоколы** | Модели OSI и TCP/IP, адресация и маршрутизация, DNS, HTTP/HTTPS, TLS/SSL, анализ трафика (`Wireshark`, `tcpdump`), диагностика узлов, файрволы (`iptables`, `ufw`). |
+| **💻 Программирование на C / C++** | `C`, `C++20`, ООП, структуры данных, указатели, управление памятью, STL, `CMake`, `Qt`, `Dear ImGui`; отладка (`GDB`, `Valgrind`), контроль утечек и защита от переполнения буфера. |
+| **🛡️ Front-End и веб-безопасность** | `HTML5`, `CSS3`, DOM, `JavaScript`; клиентские угрозы OWASP (`XSS`, `CSRF`, `Clickjacking`), защитные HTTP-заголовки (`CSP`, `CORS`, `HSTS`), безопасная вёрстка. |
+| **🐍 Python (Скрипты и автоматизация)** | Автоматизация рутинных задач, парсинг текстовых файлов и логов, отправка сетевых HTTP-запросов, утилиты проверки конфигураций. |
+| **🔧 Инструментарий аудита и разработки** | `Git / GitHub`, аудит портов и сервисов (`Nmap`), сборка проектов (`CMake`, `Make`, `MinGW`), стандарты ИБ и принципы защищённой разработки. |
+
+### 🧰 Инструменты и ОС
+
+<p>
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-0f172a?style=flat-square&logo=nmap&logoColor=38bdf8" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Bash%20%2F%20Zsh-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash/Zsh" />
+  <img src="https://img.shields.io/badge/GDB%20%2F%20Valgrind-1e293b?style=flat-square&logo=gnu&logoColor=white" alt="GDB/Valgrind" />
+  <img src="https://img.shields.io/badge/Iptables%20%2F%20UFW-1e293b?style=flat-square&logo=linux&logoColor=38bdf8" alt="Iptables/UFW" />
+  <img src="https://img.shields.io/badge/Git%20%2F%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git/GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+</p>
+
+---
+
+## 🌍 Языки и интересы
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗣️ Иностранные языки</h4>
+      <ul>
+        <li><b>Русский</b> — Родной</li>
+        <li><b>Английский</b> — B1 (Средний): чтение технической документации, бюллетеней ИБ и стандартов OWASP</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎯 Интересы и устремления</h4>
+      <ul>
+        <li><b>CTF и состязания:</b> практические задачи по анализу уязвимостей и механизмам защиты</li>
+        <li><b>Homelab и виртуализация:</b> изолированные тестовые среды, файрволы и харденинг ОС</li>
+        <li><b>Исследования в ИБ:</b> бюллетени безопасности, стандарты OWASP, профильная литература</li>
+        <li><b>Спорт:</b> волейбол, регулярные тренировки и дисциплина</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 Статистика GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Timka111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Timka111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>🌐 Полная интерактивная веб-версия резюме доступна в этом репозитории (<a href="./index.html"><code>index.html</code></a> / <a href="https://timka111.github.io/Timka111/">GitHub Pages</a>).</sub>
+</div>
